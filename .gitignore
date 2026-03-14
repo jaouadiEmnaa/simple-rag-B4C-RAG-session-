@@ -8,7 +8,6 @@ examples/tmp.pdf
 *.DS_Store
 
 ### dotenv ###
-.env
 
 ### Python ###
 # Byte-compiled / optimized / DLL files
@@ -182,3 +181,5 @@ poetry.toml
 pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/dotenv,python
+config.bat
+node_modules
